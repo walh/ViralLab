@@ -1,4 +1,13 @@
-    margin-top: 4rem;
+"""Viralytics — TikTok-inspired interactive showcase for the original trained model."""
+from pathlib import Path
+import html
+import joblib
+import numpy as np
+import pandas as pd
+import plotly.graph_objects as go
+import streamlit as st
+
+margin-top: 4rem;
     padding: 28px 0 18px;
     border-top: 1px solid #293544;
     color: #aebbd0;
